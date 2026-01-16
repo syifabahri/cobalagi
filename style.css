@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+  touch-action: manipulation;
+}
+
+canvas {
+  pointer-events: none;
+}
+
+#ui {
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+
+#ui button {
+  min-width: 110px;
+  padding: 12px 14px;
+  font-size: 14px;
+  border: none;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.85);
+  color: black;
+  cursor: pointer;
+}
+
+#ui button.active {
+  background: #00c8ff;
+  color: white;
+}
